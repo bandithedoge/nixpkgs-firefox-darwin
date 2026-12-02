@@ -1,18 +1,18 @@
 {
   "firefox": {
-    "version": "161.0",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/mac/en-US/Firefox%20161.0.dmg",
-    "sha256": "18f398ada9ba9faa5458dc01c2a68fc7df35517283be2e7a421a0867c5f47f83"
+    "version": "161.0.1",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
+    "sha256": "ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956"
   },
   "firefox-beta": {
-    "version": "162.0b4",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0b4/mac/en-US/Firefox%20162.0b4.dmg",
-    "sha256": "5933d6b9548c1a0c5f00673ca3e088770e7120b0348b293f75c695f12e86ce53"
+    "version": "162.0b5",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg",
+    "sha256": "ba3efcf5779e5df95774ac965f83ca1d2a08be4c920d546734ed64f2c1259a1d"
   },
   "firefox-devedition": {
-    "version": "162.0b4",
-    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b4/mac/en-US/Firefox%20162.0b4.dmg",
-    "sha256": "1cb966575ca9b8f6f30f9bea146447abbd01809aa7cc0794999839f08b687a63"
+    "version": "162.0b5",
+    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg",
+    "sha256": "8744a0881e28ba5c8601e2c976330fab092c9ec8add7469c2aea46fd27c1812f"
   },
   "firefox-esr": {
     "version": "153.8.0esr",
@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "163.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/11/2026-11-30-21-17-06-mozilla-central/firefox-163.0a1.en-US.mac.dmg",
-    "sha256": "8bfaf6e85190672f4b60725ac2ce4ae420da6b1d4fe15d5cd68153ce7400de86"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-02-09-56-09-mozilla-central/firefox-163.0a1.en-US.mac.dmg",
+    "sha256": "bf9066bb4548a03d0c3e9d49108c10321230d9fb35b4625b0af94eb8dfa614d5"
   },
   "librewolf-arm64": {
     "version": "161.0-1",
@@ -35,9 +35,9 @@
     "sha256": "39279c7591b20354292f5cbd51a680ec1a35c7b2c4e38f49654a6c8bf9be5910"
   },
   "floorp-x86_64": {
-    "version": "v12.21.3",
-    "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.3/floorp-macOS-universal.dmg",
-    "sha256": "455a419cb4d560335fa07ade6ddc6af7a34fa17bd887a73d8916aa54436a565a"
+    "version": "v12.21.4",
+    "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-macOS-universal.dmg",
+    "sha256": "9e87b7d6d00d137e489d14a4eec7150a0ae83c3dca61ad3f7ce3d61480d3a09c"
   },
   "zen-browser": {
     "version": "1.25b",
