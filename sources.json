@@ -20,19 +20,19 @@
     "sha256": "697d584970b54874ee42b27a112c995362430c4119eb1c469dd692ece92cd132"
   },
   "firefox-nightly": {
-    "version": "163.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-02-09-56-09-mozilla-central/firefox-163.0a1.en-US.mac.dmg",
-    "sha256": "bf9066bb4548a03d0c3e9d49108c10321230d9fb35b4625b0af94eb8dfa614d5"
+    "version": "164.0a1",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-04-07-13-55-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "294fb420568103af120a735935f3a0c9c7b1a345f679f3fdebdc143f4ac53691"
   },
   "librewolf-arm64": {
-    "version": "161.0-1",
-    "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-macos-arm64-package.dmg",
-    "sha256": "5f5116de8b28eab07ddece340f10c47af7b898eeee1e229440e35388518fb9ad"
+    "version": "161.0.1-1",
+    "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-macos-arm64-package.dmg",
+    "sha256": "536fea565d9c1bf3438cd57b66e6326fa47f54961e40ce6cd4ac0247f4758b0a"
   },
   "librewolf-x86_64": {
-    "version": "161.0-1",
-    "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-macos-x86_64-package.dmg",
-    "sha256": "39279c7591b20354292f5cbd51a680ec1a35c7b2c4e38f49654a6c8bf9be5910"
+    "version": "161.0.1-1",
+    "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-macos-x86_64-package.dmg",
+    "sha256": "92093dfcf60323c522b350aa2b256cbfaa58af4948f3354f5b1e46d7a2f1e174"
   },
   "floorp-x86_64": {
     "version": "v12.21.4",
