@@ -5,14 +5,14 @@
     "sha256": "f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835"
   },
   "firefox-beta": {
-    "version": "163.0b4",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b4/mac/en-US/Firefox%20163.0b4.dmg",
-    "sha256": "bc0f69ecc4ba7b14ef793880cb3174580b30f1195b9524ca61d390092897fe33"
+    "version": "163.0b5",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b5/mac/en-US/Firefox%20163.0b5.dmg",
+    "sha256": "704645e354cbec157e5f5ea1aa33ffe9b6ddcdcc13689eaaedc85fb421aa2485"
   },
   "firefox-devedition": {
-    "version": "163.0b4",
-    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b4/mac/en-US/Firefox%20163.0b4.dmg",
-    "sha256": "41cb0f6ab4c386b9d7538b3aeb404a907b79f09abfde9b3c68e3c8874b5cad54"
+    "version": "163.0b5",
+    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b5/mac/en-US/Firefox%20163.0b5.dmg",
+    "sha256": "83c665fcbe334517af51839672e1749e2721b4b19e724b501ab497157718aaf8"
   },
   "firefox-esr": {
     "version": "153.9.0esr",
@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "164.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-15-21-10-48-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
-    "sha256": "57bd2183aac9b7cf6bdf05fe3f8a04196335e5033f0cf96be83f05d688a36b3f"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-16-21-47-02-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "0f9b80321391cbbf040bc12d9a78024e8f197c1d21c588f2f24487ff47dabb30"
   },
   "librewolf-arm64": {
     "version": "162.0.1-1",
