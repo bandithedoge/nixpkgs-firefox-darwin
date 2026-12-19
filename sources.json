@@ -5,14 +5,14 @@
     "sha256": "f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835"
   },
   "firefox-beta": {
-    "version": "163.0b5",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b5/mac/en-US/Firefox%20163.0b5.dmg",
-    "sha256": "704645e354cbec157e5f5ea1aa33ffe9b6ddcdcc13689eaaedc85fb421aa2485"
+    "version": "163.0b6",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b6/mac/en-US/Firefox%20163.0b6.dmg",
+    "sha256": "3b7b1fa9e1d67716779ba8f09b6247e696c0208e1400347c3364a868485d2dde"
   },
   "firefox-devedition": {
-    "version": "163.0b5",
-    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b5/mac/en-US/Firefox%20163.0b5.dmg",
-    "sha256": "83c665fcbe334517af51839672e1749e2721b4b19e724b501ab497157718aaf8"
+    "version": "163.0b6",
+    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b6/mac/en-US/Firefox%20163.0b6.dmg",
+    "sha256": "24f3beff3434712a2af9ca2876544b0bed96353fdaa5bffc036fcdce30721b07"
   },
   "firefox-esr": {
     "version": "153.9.0esr",
@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "164.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-17-21-51-34-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
-    "sha256": "bcb01c5ff1fd3431b08576d6ab678f851f3f8c10d4f41508bcd1178bf9db45c7"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-18-21-38-29-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "89079a1cb1455c81ee8433d84292e4fbf7f05db4d214265a81b24f3b4235d533"
   },
   "librewolf-arm64": {
     "version": "162.0.1-1",
@@ -40,8 +40,8 @@
     "sha256": "d6af3595f501371c2f4512abe0f985bc85b067ae8d8ec796da9f62be7e52501d"
   },
   "zen-browser": {
-    "version": "1.26b",
-    "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg",
-    "sha256": "dabc7ceb98ad232485b9924512d90db8d83612dcdbbcc3395ae5431dda50b98f"
+    "version": "1.27b",
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.macos-universal.dmg",
+    "sha256": "ff3b283985274d34511696ff58fc28b90678ce25573277b9f8b4301f44ea2a83"
   }
 }
