@@ -1,18 +1,18 @@
 {
   "firefox": {
-    "version": "162.0.1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-US/Firefox%20162.0.1.dmg",
-    "sha256": "f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835"
+    "version": "162.0.2",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/mac/en-US/Firefox%20162.0.2.dmg",
+    "sha256": "ee89a010cdb8febbc9883fa48b690f5c301971a0ea40050920242a50bacb62e6"
   },
   "firefox-beta": {
-    "version": "163.0b6",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b6/mac/en-US/Firefox%20163.0b6.dmg",
-    "sha256": "3b7b1fa9e1d67716779ba8f09b6247e696c0208e1400347c3364a868485d2dde"
+    "version": "163.0b7",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b7/mac/en-US/Firefox%20163.0b7.dmg",
+    "sha256": "d9b1bfc68b79a3d8c19f93606fd6d830aaf5b7deab38cb9d649b2207406a8c95"
   },
   "firefox-devedition": {
-    "version": "163.0b6",
-    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b6/mac/en-US/Firefox%20163.0b6.dmg",
-    "sha256": "24f3beff3434712a2af9ca2876544b0bed96353fdaa5bffc036fcdce30721b07"
+    "version": "163.0b7",
+    "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b7/mac/en-US/Firefox%20163.0b7.dmg",
+    "sha256": "013c28dc8fbd00bf85d8c98ea7398de56db779523001684497d192ac78d2f236"
   },
   "firefox-esr": {
     "version": "153.9.0esr",
@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "164.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-20-20-52-13-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
-    "sha256": "8aa2d00ccfccb9f9ac81631672a296d11984cae255e79e4d745a1c8d755c8110"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-21-21-51-06-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "7a30cc77b505d0c31a2cc7877f2ab782cce7e8d870d9691549bd88a314230e1e"
   },
   "librewolf-arm64": {
     "version": "162.0.1-1",
