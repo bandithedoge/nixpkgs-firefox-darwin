@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "164.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-21-21-51-06-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
-    "sha256": "7a30cc77b505d0c31a2cc7877f2ab782cce7e8d870d9691549bd88a314230e1e"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-23-21-26-55-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "3e8390419d4c10efc7ec8b086f83525cc5fff5855d7052d94416bd289fdfafb0"
   },
   "librewolf-arm64": {
     "version": "162.0.1-1",
@@ -40,8 +40,8 @@
     "sha256": "d6af3595f501371c2f4512abe0f985bc85b067ae8d8ec796da9f62be7e52501d"
   },
   "zen-browser": {
-    "version": "1.27.1b",
-    "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg",
-    "sha256": "b8fe12337a940662ce647684bb012dc11fcac5b2643163ded81d393ae9e47cdd"
+    "version": "1.28b",
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.macos-universal.dmg",
+    "sha256": "16a9a3919fc8c57df82044066099a216dc8d27662caeec238f977e8c39810958"
   }
 }
